@@ -1,0 +1,44 @@
+:root {
+  /* Superficies y bordes */
+  --bg-asphalt: #0d0f12;
+  --bg-surface: #161a20;
+  --bg-elevated: #1f242d;
+  --border-subtle: #2a313d;
+  --border-active: #e63926;
+
+  /* Marca y acciones */
+  --accent-red: #e63926;
+  --accent-red-hover: #c82d1c;
+  --accent-red-tint: rgba(230, 57, 38, 0.08);
+
+  /* Estados operativos */
+  --status-open: #22c55e;
+  --status-break: #f59e0b;
+  --status-closed: #ef4444;
+
+  /* Tipografía */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Familias tipográficas */
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+
+  /* Radios */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-asphalt);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
